@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "latest_version": "V8.99",
-  "release_filename": "InfiniteBOT-Codex-Workspace-v8.99.zip",
-  "release_sha256": "ca1bd9563efe5150973c8a46645e99020e857db07150caafc4bbe3280ca42aef",
-  "published_at": "2026-12-16T12:54:28.374181+00:00"
+  "latest_version": "V8.100",
+  "release_filename": "InfiniteBOT-Codex-Workspace-v8.100.zip",
+  "release_sha256": "9baa935b4b36b3d9422f5cd86c1f52fd2114739de722f13a21996dfe167b62fc",
+  "published_at": "2026-12-22T05:33:26.365778+00:00"
 }
